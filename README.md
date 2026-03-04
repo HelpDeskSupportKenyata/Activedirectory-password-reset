@@ -1,7 +1,5 @@
 # Active-Directory-Password-Reset-Lab
 
-Watch me build this lab here! *(Add Loom link)*
-
 Practice resetting passwords and managing account lockouts in Active Directory.
 
 ---
@@ -46,3 +44,4 @@ Practice resetting passwords and managing account lockouts in Active Directory.
 ## ✅ Outcome
 
 Demonstrated the ability to reset passwords, unlock accounts, and restore user access within an Active Directory domain.
+
